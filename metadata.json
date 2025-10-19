@@ -1,0 +1,5 @@
+{
+  "name": "Veterinary Clinical Notes Generator",
+  "description": "An AI-powered application to generate structured veterinary or telemedicine-style clinical notes for various types of dermatitis in dogs, with customizable parameters and CSV export functionality.",
+  "requestFramePermissions": []
+}
